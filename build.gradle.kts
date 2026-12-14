@@ -9,8 +9,9 @@ plugins {
 
 allprojects {
     plugins.withType<org.jetbrains.kotlin.gradle.targets.js.yarn.YarnPlugin> {
-        the<org.jetbrains.kotlin.gradle.targets.js.yarn.YarnRootExtension>().yarnLockMismatchReport =
-            org.jetbrains.kotlin.gradle.targets.js.yarn.YarnLockMismatchReport.NONE
-        the<org.jetbrains.kotlin.gradle.targets.js.yarn.YarnRootExtension>().yarnLockAutoReplace = true
+        the<org.jetbrains.kotlin.gradle.targets.js.yarn.YarnRootExtension>().yarnLockMismatchReportProperty.set(
+            org.jetbrains.kotlin.gradle.targets.js.yarn.YarnLockMismatchReport.NONE,
+        )
+        the<org.jetbrains.kotlin.gradle.targets.js.yarn.YarnRootExtension>().yarnLockAutoReplaceProperty.set(true)
     }
 }

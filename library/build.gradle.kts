@@ -55,7 +55,6 @@ kotlin {
     macosArm64()
     tvosArm64()
     tvosSimulatorArm64()
-    watchosArm32()
     watchosArm64()
     watchosSimulatorArm64()
     val useChrome = System.getenv("CI") == "true"
